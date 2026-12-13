@@ -1,2 +1,3 @@
 # networking-journey
-My journey to becoming a Cloud Network Engineer: CCNA notes, Packet Tracer labs, and projects.
+
+My networking study notes: what I learn each week on my way to becoming a Cloud Network Engineer.
